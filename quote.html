@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<!--
+Template Name: CargoPush
+File Name: quote.html
+Author Name: ThemeVault
+Author URI: https://www.themevault.net/
+License URI: https://www.themevault.net/license/
+Version: 2.0
+-->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Get a Quote - CargoPush</title>
+    <meta name="description" content="Tell us what you are shipping, from where to where, and we will price it within one working day.">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    <link rel="stylesheet" href="css/bs3-compat.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+        <header>
+            <nav class="navbar navbar-expand-md tv-navbar-default navbar-fixed-top fixed-top">
+                <div class="container">
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#myNavbar">
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                        <a class="navbar-brand" href="index.html"><img src="images/logo.png" alt="logo"></a>
+                    </div>
+                    <div class="collapse navbar-collapse" id="myNavbar">
+                        <ul class="nav navbar-nav navbar-right">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="service.html">Service</a></li>
+                            <li class="nav-item"><a class="nav-link" href="price.html">Pricing</a></li>
+                            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Pages
+                                    <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="about.html">About</a></li>
+                                    <li><a class="dropdown-item" href="404.html">404</a></li>
+                                    <li><a class="dropdown-item" href="styleguide.html">StyleGuide</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+<div class="tv-innerpage-banner">
+            <div class="tv-innerpage-content">
+                <h1>Get a Quote</h1>
+                <ol class="breadcrumb">
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li class="active">Get a Quote</li>
+                </ol>
+            </div>
+        </div>
+        <section class="tv-section">
+            <header class="tv-section-heading tv-marginB-100">
+                <h2>
+                    <img class="tv-left-line" alt="" src="images/title-left-bar.png">
+                    Request a Quote
+                    <img class="tv-right-line" alt="" src="images/title-right-bar.png">
+                </h2>
+                <p>Tell us what you are shipping and we will price it within one working day</p>
+            </header>
+            <div class="tv-section-content">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-8 col-12">
+                            <div class="tv-contact-form">
+                                <form id="tv-quote-form" method="post" action="" novalidate>
+                                    <div class="col-lg-6 col-12">
+                                        <input id="q-name" class="form-control" type="text" required placeholder="Your Name" name="name" aria-label="Your Name">
+                                    </div>
+                                    <div class="col-lg-6 col-12">
+                                        <input id="q-email" class="form-control" type="email" required placeholder="Your Email" name="email" aria-label="Your Email">
+                                    </div>
+                                    <div class="col-lg-6 col-12">
+                                        <input id="q-phone" class="form-control" type="tel" required placeholder="Telephone" name="phone" aria-label="Telephone">
+                                    </div>
+                                    <div class="col-lg-6 col-12">
+                                        <input id="q-company" class="form-control" type="text" placeholder="Company (optional)" name="company" aria-label="Company (optional)" >
+                                    </div>
+                                    <div class="col-lg-6 col-12">
+                                        <input id="q-from" class="form-control" type="text" required placeholder="Collect from (city or postcode)" name="from" aria-label="Collect from (city or postcode)">
+                                    </div>
+                                    <div class="col-lg-6 col-12">
+                                        <input id="q-to" class="form-control" type="text" required placeholder="Deliver to (city or postcode)" name="to" aria-label="Deliver to (city or postcode)">
+                                    </div>
+                                    <div class="col-lg-4 col-12">
+                                        <select id="q-mode" class="form-control" name="mode" required aria-label="Transport mode">
+                                            <option value="" selected disabled>Transport mode</option>
+                                            <option>Road</option>
+                                            <option>Air</option>
+                                            <option>Sea</option>
+                                            <option>Best available</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-lg-4 col-12">
+                                        <input id="q-weight" class="form-control" type="number" required placeholder="Total weight (kg)" name="weight" aria-label="Total weight (kg)" min="1">
+                                    </div>
+                                    <div class="col-lg-4 col-12">
+                                        <input id="q-date" class="form-control" type="date" required placeholder="Ready date" name="date" aria-label="Ready date">
+                                    </div>
+                                    <div class="col-lg-12 col-12">
+                                        <textarea id="q-details" class="form-control" placeholder="Anything else: dimensions, pallets, hazardous goods, special handling" rows="3" name="details" aria-label="Details"></textarea>
+                                    </div>
+                                    <div class="col-lg-12 col-12">
+                                        <button type="submit" class="btn-blk btn-block">
+                                            <span class="btn-bg-top"></span>
+                                            <span class="btn-bg-bottom"></span>
+                                            <span class="btn-text">Send Request</span>
+                                        </button>
+                                    </div>
+                                    <p class="tv-form-note" hidden tabindex="-1" role="status">Thanks — your request is in. A quote will be with you within one working day.</p>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-12 tv-side-col">
+                            <div class="tv-service-content">
+                                <div class="tv-service-img">
+                                    <img src="images/route-icon.png" alt="" style="width: 50px">
+                                </div>
+                                <div class="tv-service-details">
+                                    <h4>How quoting works</h4>
+                                    <p>We price on route, weight, volume and speed. For anything under two pallets the price is fixed; larger or unusual loads get a call from a planner to confirm the details before we commit.</p>
+                                </div>
+                            </div>
+                            <div class="tv-service-content">
+                                <div class="tv-service-img">
+                                    <img src="images/customer-icon.png" alt="" style="width: 50px">
+                                </div>
+                                <div class="tv-service-details">
+                                    <h4>Prefer to talk?</h4>
+                                    <p>The dispatch desk answers on <a href="tel:+1-202-555-0100">1-202-555-0100</a>, six in the morning to ten at night, seven days a week.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="tv-section">
+            <div class="tv-section-content">
+                <div class="tv-subscribe">
+                    <div class="container">
+                        <div class="row">
+                            <div class="w-100 px-0"><div class="tv-subscribe-content">
+                                <div class="col-lg-6 col-md-12 col-12">
+                                    <h4><span class="tv-subscribe-icon"><i class="fas fa-envelope"></i> </span>SIGN UP FOR NEWSLETTER TO GET UPDATES AND NEWS </h4>
+                                </div>
+                                <div class="col-lg-6 col-md-12 col-12">
+                                    <form novalidate>
+                                        <div class="tv-subscribe-input">
+                                            <input type="email" placeholder="YOUR E-MAIL" name="subscribe" required aria-label="Your email">
+                                        </div>
+                                        <div class="tv-subscribe-btn">
+                                            <button class="btn" type="submit">
+                                                <span class="btn-bg-top"></span>
+                                                <span class="btn-bg-bottom"></span>
+                                                <span class="btn-text">Subscribe</span>
+                                            </button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="tv-footer">
+                <div class="tv-footer-links">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-4 col-md-12 col-12">
+                                <div class="tv-footer-content">
+                                    <div class="tv-logo-content">
+                                        <div class="tv-footer-logo">
+
+                                        </div>
+                                        <p>Shipping news and capacity updates once a month. No spam, unsubscribe any time.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-2 col-md-3 col-12">
+                                <div class="tv-footer-content">
+                                    <h4>Quick Links</h4>
+                                    <ul class="tv-custom-menu">
+                                        <li><a href="index.html"><span>Home</span></a></li>
+                                        <li><a href="price.html"><span>Pricing</span></a></li>
+                                        <li><a href="quote.html"><span>Get a Quote</span></a></li>
+                                        <li><a href="blog.html"><span>News</span></a></li>
+                                        <li><a href="contact.html"><span>Contact</span></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-lg-2 col-md-3 col-12">
+                                <div class="tv-footer-content">
+                                    <h4>Company</h4>
+                                    <ul class="tv-custom-menu">
+                                        <li><a href="about.html"><span>About Us</span></a></li>
+                                        <li><a href="our-history.html"><span>Our History</span></a></li>
+                                        <li><a href="global-coverage.html"><span>Global Coverage</span></a></li>
+                                        <li><a href="our-fleet.html"><span>Our Fleet</span></a></li>
+                                        <li><a href="careers.html"><span>Careers</span></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6 col-12 tv-paddingL">
+                                <div class="tv-footer-content">
+                                    <h4>Company Info</h4>
+                                    <ul class="tv-contact-address-link">
+                                        <li>
+                                            <i class="fas fa-location-arrow fa-lg"></i>
+                                            701 Old York Drive Richmond USA.
+                                        </li>
+                                        <li>
+                                            <i class="fas fa-phone fa-lg"></i>
+                                            <a href="tel:+1-202-555-0100"> +1-202-555-0100</a>
+                                        </li>
+                                        <li>
+                                            <i class="fas fa-envelope fa-lg"></i>
+                                            <a href="mailto:info@example.com"> info@example.com</a>
+                                        </li>
+                                    </ul>
+                                    <div class="tv-footer-social-links">
+                                        <h5>We're Social</h5>
+                                        <ul class="tv-social-links">
+                                            <li>
+                                                <a href="#" aria-label="Twitter">
+                                                    <i class="fab fa-twitter"></i>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="#" aria-label="Facebook">
+                                                    <i class="fab fa-facebook-f"></i>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="#" aria-label="Instagram">
+                                                    <i class="fab fa-instagram"></i>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="#" aria-label="Google Plus">
+                                                    <i class="fab fa-google-plus-g"></i>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tv-footer-copyright">
+                    <div class="tv-copyright">
+                        © 2026 All rights reserved. Template by
+                        <a href="https://www.themevault.net/cargopush-logistics-company-website-template" target="_blank"><b>ThemeVault</b></a>.
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    <button type="button" id="back-to-top" class="scrollTop back-to-top tv-back-to-top" title="Back to top" aria-label="Back to top">
+        <i class="fas fa-chevron-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="js/bootstrap.bundle.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>

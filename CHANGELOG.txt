@@ -1,0 +1,155 @@
+CargoPush — Logistics Company HTML5 Template
+============================================
+
+Version 2.3.1
+- Heading structure tidied for accessibility and search.
+
+Version 2.3
+- Clearer code comments in the template files.
+
+Version 2.2 — November 2026
+------------------
+
+- Pricing: each of the four plans lists its own features (monthly
+  volume, transport modes, insurance cover, tracking or customs,
+  support or storage) instead of the same five lines on every plan.
+- Pricing: the Online Booking button on each plan now opens the
+  quote form. In earlier versions it did nothing.
+- Our Fleet: new photos for Vans, Sea Freight and Specialist
+  Transport (they showed a sports car, a cruise ship and a hatchback).
+  Credits in IMAGE-CREDITS.txt.
+- Footer: the two link columns are headed Quick Links and Company
+  (both read "Custom Menu"), Quick Links has Get a Quote in place of
+  a repeated Global Coverage link, and the sample email address is
+  info@example.com.
+
+Version 2.1 — November 2026
+------------------
+
+- Real copy in place of the placeholder Latin on all fifteen pages:
+  section subtitles, the five services, About, the six reasons to
+  choose us, the four counters, the testimonials, the blog cards and
+  post, the footer newsletter text and the style guide's samples.
+- The vehicle hire tables list real specifications for each truck,
+  ship, car and plane, with labels that suit ships and aircraft.
+- Four blog posts with their own titles and categories, a real
+  author and comments dated 2026; two testimonials from two
+  different customers.
+- Footer year 2026 on every page, and the blog sidebar lists the real
+  posts instead of "Blog Post One" to "Four".
+
+Version 2.0 — 2026
+------------------
+
+A full rebuild on a modern stack, plus six pages the site was missing. The
+design is unchanged: the same layout, colours, type and spacing, checked
+block by block against version 1 on all nine original pages at desktop,
+tablet and phone widths — measured, not eyeballed. Every grid column keeps
+its box, every image fills the same frame, every icon resolves.
+
+
+SIX NEW PAGES
+- single-service.html — the service detail page. Version 1's service cards
+  were bare headings with nowhere to go; every card now links here, with a
+  "Read More" button under the text so visitors can tell there is more.
+- quote.html — the quote request form. The home page's "Online Booking"
+  button and the three "Continue" buttons on the pricing cards all pointed at
+  an empty href; they now open this page.
+- global-coverage.html — regions, hubs, a transit-time table and counters.
+- our-history.html — the company story with milestones and counters.
+- our-fleet.html — the vehicle range, one card per class.
+- careers.html — open roles and an application form.
+
+The last four were in every footer of version 1 as "Global Coverage",
+"Our History", "Our Fleet" and "Careers" — links with an empty href that
+reloaded whatever page you were on. That is 52 dead footer links across the
+original pages, now resolving.
+
+
+FRAMEWORK
+- Rebuilt on Bootstrap 5.3 (was Bootstrap 3.3.6): grid, navbar, dropdown,
+  tabs and forms all use current markup.
+- jQuery 3.2, Owl Carousel, Waypoints and CounterUp are gone. The template
+  ships one plain JavaScript file (js/main.js, 15 KB) covering all seven
+  sliders, the counters, the navbar, form validation and back-to-top. No
+  build step, no dependencies.
+- The seven inline <script> blocks that configured the sliders on the home
+  page are gone; each slider's settings travel on its element as a data
+  attribute, so you can change the speed or item count without touching JS.
+- Font Awesome 4.7 → 6.7. Every icon was re-resolved against the shipped font
+  rather than renamed by pattern.
+- JavaScript payload 188 KB → 96 KB. Fonts 916 KB → 408 KB.
+
+
+SLIDERS
+- The hero, the four fleet tabs, the "Our Awesome Stuff" strip and the
+  testimonials all slide at the same speeds as version 1, with the same
+  arrows and the same wrap-around.
+- The fleet sliders inside the tabs now lay themselves out when their tab is
+  opened. In version 1 a slider inside a hidden tab could come up zero pixels
+  wide.
+- "Previous" works on the first slide of the services strip; in version 1 it
+  did nothing.
+- Autoplay pauses while the pointer is over the testimonials, and every
+  slider respects the visitor's reduced-motion setting.
+
+
+FONTS
+- Oswald and Roboto shipped as FIVE separate font families, one per weight —
+  a Font Squirrel default that defeats font-weight: asking for bold inside a
+  single-weight family makes the browser fake it. Consolidated to two real
+  families with their weights attached, so bold is now the designed bold.
+- Only .woff2 ships. Version 1 shipped .woff as well, and .eot/.svg/.ttf for
+  the icon font, for browsers that have been gone for a decade.
+
+
+LINKS AND FORMS
+- Twelve "Why Choose Us" feature titles were wrapped in an href="#" link
+  that scrolled to the top of the page and took a tab stop. The link is gone;
+  the hover styling stays.
+- The blog's "Read More", post titles and comment counts open the post; the
+  sidebar's popular tags open the blog listing. All were href="#".
+- The newsletter field is an email input; the contact, quote, careers and
+  newsletter forms validate before they submit and show a confirmation
+  message, instead of posting to nowhere.
+- Every link to themevault.net is https.
+
+
+ACCESSIBILITY
+- Social links announce which network instead of reading out "link" four
+  times; the back-to-top control is a button with a label.
+- Every form field has a label; every image has alt text; decorative icons
+  are hidden from screen readers.
+- The dropdown menu, tabs and mobile navigation work from the keyboard.
+
+
+MOBILE AND TABLET
+- The navigation collapses at the same width as version 1 (below 768px) and
+  the menu items keep their spacing on a phone.
+- Pricing cards, counters and media blocks stack on a phone exactly as they
+  did; the counter icons on the yellow band are the dark set, so all of them
+  are visible.
+- Page heights match version 1 to within a few pixels at 1280, 768 and 375.
+
+
+FILES
+- index.html, about.html, service.html, single-service.html, price.html,
+  quote.html, blog.html, single-blog.html, contact.html,
+  global-coverage.html, our-history.html, our-fleet.html, careers.html,
+  styleguide.html, 404.html
+- css/bootstrap.min.css, css/fontawesome.min.css, css/bs3-compat.css,
+  css/style.css
+- js/bootstrap.bundle.min.js, js/main.js
+- fonts/ (Oswald, Roboto — woff2), webfonts/ (Font Awesome 6 — woff2)
+- images/
+
+
+Version 1.0
+-----------
+- Initial release.
+
+
+LICENSE
+-------
+See License.txt. Keep the "Design by ThemeVault" credit in the footer unless
+you hold a licence that removes it.
